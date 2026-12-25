@@ -1,0 +1,20 @@
+steps
+just follow below steps
+
+first install python 3.7 and after installation copy all below commands and paste in commadn prompt
+so all packages can be installed
+
+pip install nltk==3.4.5
+pip install torch==1.12.1
+pip install torchvision==0.13.1
+pip install transformers==4.19.2
+pip install sentencepiece
+
+then double click on download_nltk.bat to download NLTK packages and when u run this
+then u will get white window like back screen and in that screen just click on download button
+and wait till all packages download and once download then window change to green colour then u can
+close that window and run project
+
+to run the project double click on run.bat file
+
+
